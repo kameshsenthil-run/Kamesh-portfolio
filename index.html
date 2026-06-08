@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kamesh | Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader">
+    <div class="loader-content">
+      <div class="loader-ring"></div>
+      <span class="loader-text">K</span>
+    </div>
+  </div>
+
+  <!-- Scroll To Top -->
+  <button id="scrollTop" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">Kamesh<span class="dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Certs</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-sun" id="themeIcon"></i>
+        </button>
+        <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-text" data-reveal>
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for Projects
+        </div>
+        <h1 class="hero-name">Hi, I'm <span class="gradient-text">Kamesh</span></h1>
+        <h2 class="hero-title">
+          <span class="static-text">I'm a </span>
+          <span class="typed-text" id="typedText"></span>
+          <span class="cursor">|</span>
+        </h2>
+        <p class="hero-desc">A passionate first-year Computer Science Engineering student who loves building elegant digital experiences — from clean frontends to powerful backends.</p>
+        <div class="hero-btns">
+          <a href="#" class="btn btn-primary" download>
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fas fa-paper-plane"></i> Contact Me
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num" data-target="7">0</span>+
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num" data-target="5">0</span>+
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num" data-target="1">0</span>
+            <span class="stat-label">Year Exp</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual" data-reveal>
+        <div class="profile-wrapper">
+          <div class="profile-ring ring-1"></div>
+          <div class="profile-ring ring-2"></div>
+          <div class="profile-img-container">
+            <div class="profile-placeholder">
+              <span>K</span>
+            </div>
+          </div>
+          <div class="floating-card card-1">
+            <i class="fab fa-react"></i>
+            <span>React JS</span>
+          </div>
+          <div class="floating-card card-2">
+            <i class="fab fa-node-js"></i>
+            <span>Node JS</span>
+          </div>
+          <div class="floating-card card-3">
+            <i class="fas fa-database"></i>
+            <span>MySQL</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Get To Know Me</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass" data-reveal>
+          <div class="about-icon-row">
+            <div class="about-avatar">K</div>
+            <div class="about-title-block">
+              <h3>Kamesh</h3>
+              <p>CS Engineering Student</p>
+            </div>
+          </div>
+          <p class="about-bio">I'm a first-year Computer Science Engineering student at KPR Institute of Engineering and Technology, deeply passionate about building things for the web. I thrive at the intersection of creativity and logic — crafting UI that users love and backends that just work.</p>
+          <p class="about-bio">My journey into tech started with curiosity and evolved into a full-blown obsession with clean code, responsive design, and impactful applications. I'm constantly learning and building.</p>
+          <div class="about-info-grid">
+            <div class="info-item">
+              <i class="fas fa-graduation-cap"></i>
+              <div>
+                <span class="info-label">Degree</span>
+                <span class="info-val">B.E. CSE (1st Year)</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <span class="info-label">Location</span>
+                <span class="info-val">Tamil Nadu, India</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <span class="info-label">Email</span>
+                <span class="info-val">25cs098@kpriet.ac.in</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <span class="info-label">Phone</span>
+                <span class="info-val">+91 7530098146</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-right" data-reveal>
+          <div class="interest-cards">
+            <h3 class="sub-heading">What I Love</h3>
+            <div class="interests-grid">
+              <div class="interest-chip"><i class="fas fa-code"></i> Web Dev</div>
+              <div class="interest-chip"><i class="fas fa-mobile-alt"></i> Responsive Design</div>
+              <div class="interest-chip"><i class="fas fa-server"></i> Backend Dev</div>
+              <div class="interest-chip"><i class="fas fa-database"></i> Databases</div>
+              <div class="interest-chip"><i class="fas fa-palette"></i> UI/UX</div>
+              <div class="interest-chip"><i class="fas fa-lightbulb"></i> Problem Solving</div>
+            </div>
+          </div>
+          <div class="goals-card glass">
+            <h3 class="sub-heading"><i class="fas fa-bullseye"></i> Career Goals</h3>
+            <ul class="goals-list">
+              <li><i class="fas fa-check-circle"></i> Master full-stack development</li>
+              <li><i class="fas fa-check-circle"></i> Build impactful open-source projects</li>
+              <li><i class="fas fa-check-circle"></i> Land a role at a top tech company</li>
+              <li><i class="fas fa-check-circle"></i> Contribute to the developer community</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skills-bars glass" data-reveal>
+          <h3 class="sub-heading">Technical Proficiency</h3>
+          <div class="skill-item" data-percent="95">
+            <div class="skill-header">
+              <span class="skill-name"><i class="fab fa-html5"></i> HTML5</span>
+              <span class="skill-pct">95%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-item" data-percent="90">
+            <div class="skill-header">
+              <span class="skill-name"><i class="fab fa-css3-alt"></i> CSS3</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item" data-percent="85">
+            <div class="skill-header">
+              <span class="skill-name"><i class="fab fa-js-square"></i> JavaScript</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item" data-percent="90">
+            <div class="skill-header">
+              <span class="skill-name"><i class="fab fa-bootstrap"></i> Bootstrap</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item" data-percent="80">
+            <div class="skill-header">
+              <span class="skill-name"><i class="fab fa-react"></i> React JS</span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-item" data-percent="75">
+            <div class="skill-header">
+              <span class="skill-name"><i class="fab fa-node-js"></i> Node JS</span>
+              <span class="skill-pct">75%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+          <div class="skill-item" data-percent="80">
+            <div class="skill-header">
+              <span class="skill-name"><i class="fas fa-database"></i> MySQL</span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+        </div>
+        <div class="tech-stack" data-reveal>
+          <h3 class="sub-heading">Tech Stack</h3>
+          <div class="tech-grid">
+            <div class="tech-card glass"><i class="fab fa-html5 html-color"></i><span>HTML5</span></div>
+            <div class="tech-card glass"><i class="fab fa-css3-alt css-color"></i><span>CSS3</span></div>
+            <div class="tech-card glass"><i class="fab fa-js-square js-color"></i><span>JavaScript</span></div>
+            <div class="tech-card glass"><i class="fab fa-bootstrap boot-color"></i><span>Bootstrap</span></div>
+            <div class="tech-card glass"><i class="fab fa-react react-color"></i><span>React</span></div>
+            <div class="tech-card glass"><i class="fab fa-node-js node-color"></i><span>Node JS</span></div>
+            <div class="tech-card glass"><i class="fas fa-database db-color"></i><span>MySQL</span></div>
+            <div class="tech-card glass"><i class="fab fa-github"></i><span>GitHub</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div class="filter-btns" data-reveal>
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Apps</button>
+        <button class="filter-btn" data-filter="system">Systems</button>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+
+        <div class="project-card glass" data-reveal data-category="web" data-delay="0">
+          <div class="project-img">
+            <div class="project-img-bg bg1"></div>
+            <div class="project-overlay">
+              <span class="project-tag">Portfolio</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Personal Portfolio Website</h3>
+            <p>A modern, responsive portfolio showcasing projects, skills, and experience with smooth animations and dark/light mode support.</p>
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <a href="#" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> View Code</a>
+          </div>
+        </div>
+
+        <div class="project-card glass" data-reveal data-category="system" data-delay="1">
+          <div class="project-img">
+            <div class="project-img-bg bg2"></div>
+            <div class="project-overlay">
+              <span class="project-tag">Registration</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Workshop Registration System</h3>
+            <p>A full-stack system for managing workshop registrations, attendee tracking, and confirmation notifications with MySQL backend.</p>
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>Node JS</span><span>MySQL</span>
+            </div>
+            <a href="#" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> View Code</a>
+          </div>
+        </div>
+
+        <div class="project-card glass" data-reveal data-category="system" data-delay="2">
+          <div class="project-img">
+            <div class="project-img-bg bg3"></div>
+            <div class="project-overlay">
+              <span class="project-tag">Library</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Library Book Catalog</h3>
+            <p>A digital catalog system for managing library books — search, issue, return, and track availability with an intuitive UI.</p>
+            <div class="project-tech">
+              <span>React</span><span>Node JS</span><span>MySQL</span>
+            </div>
+            <a href="#" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> View Code</a>
+          </div>
+        </div>
+
+        <div class="project-card glass" data-reveal data-category="web" data-delay="3">
+          <div class="project-img">
+            <div class="project-img-bg bg4"></div>
+            <div class="project-overlay">
+              <span class="project-tag">E-Learning</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Online Course Website</h3>
+            <p>A responsive e-learning platform featuring course listings, video previews, enrollment flow, and student dashboard.</p>
+            <div class="project-tech">
+              <span>React</span><span>Bootstrap</span><span>JavaScript</span>
+            </div>
+            <a href="#" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> View Code</a>
+          </div>
+        </div>
+
+        <div class="project-card glass" data-reveal data-category="system" data-delay="4">
+          <div class="project-img">
+            <div class="project-img-bg bg5"></div>
+            <div class="project-overlay">
+              <span class="project-tag">HR Tool</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Job Application Portal</h3>
+            <p>A portal for job seekers to apply for positions and recruiters to manage applications, filter candidates, and schedule interviews.</p>
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>Node JS</span><span>MySQL</span>
+            </div>
+            <a href="#" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> View Code</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section education">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Education <span class="gradient-text">Timeline</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <div class="timeline-header">
+              <div class="timeline-icon"><i class="fas fa-university"></i></div>
+              <div>
+                <h3>B.E. Computer Science Engineering</h3>
+                <span class="timeline-place">KPR Institute of Engineering and Technology</span>
+              </div>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-badge"><i class="fas fa-calendar"></i> 2024 – Present (1st Year)</span>
+              <span class="timeline-badge active-badge">Currently Pursuing</span>
+            </div>
+            <p>Currently in my first year, diving deep into data structures, web technologies, and software engineering fundamentals.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <div class="timeline-header">
+              <div class="timeline-icon"><i class="fas fa-school"></i></div>
+              <div>
+                <h3>Higher Secondary Education (12th)</h3>
+                <span class="timeline-place">KG International School, Tamil Nadu</span>
+              </div>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-badge"><i class="fas fa-calendar"></i> 2024 – 2025</span>
+              <span class="timeline-badge score-badge"><i class="fas fa-star"></i> 80%</span>
+            </div>
+            <p>Completed higher secondary with strong academics in Science and Mathematics stream.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <div class="timeline-header">
+              <div class="timeline-icon"><i class="fas fa-school"></i></div>
+              <div>
+                <h3>Secondary Education (10th)</h3>
+                <span class="timeline-place">KG International School, Tamil Nadu</span>
+              </div>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-badge"><i class="fas fa-calendar"></i> 2022 – 2023</span>
+              <span class="timeline-badge score-badge"><i class="fas fa-star"></i> 65%</span>
+            </div>
+            <p>Completed secondary school education with solid foundational knowledge across all subjects.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="section certifications">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">My Achievements</span>
+        <h2 class="section-title">Certifi<span class="gradient-text">cations</span></h2>
+      </div>
+      <div class="cert-grid">
+        <div class="cert-card glass" data-reveal>
+          <div class="cert-icon"><i class="fab fa-html5"></i></div>
+          <div class="cert-body">
+            <h3>HTML5 & CSS3 Fundamentals</h3>
+            <p>Udemy</p>
+            <span class="cert-year">2024</span>
+          </div>
+          <div class="cert-ribbon">Verified</div>
+        </div>
+        <div class="cert-card glass" data-reveal>
+          <div class="cert-icon"><i class="fab fa-js-square"></i></div>
+          <div class="cert-body">
+            <h3>JavaScript Essentials</h3>
+            <p>Coursera</p>
+            <span class="cert-year">2024</span>
+          </div>
+          <div class="cert-ribbon">Verified</div>
+        </div>
+        <div class="cert-card glass" data-reveal>
+          <div class="cert-icon"><i class="fab fa-react"></i></div>
+          <div class="cert-body">
+            <h3>React JS Fundamentals</h3>
+            <p>freeCodeCamp</p>
+            <span class="cert-year">2024</span>
+          </div>
+          <div class="cert-ribbon">Verified</div>
+        </div>
+        <div class="cert-card glass" data-reveal>
+          <div class="cert-icon"><i class="fas fa-database"></i></div>
+          <div class="cert-body">
+            <h3>MySQL for Beginners</h3>
+            <p>Udemy</p>
+            <span class="cert-year">2024</span>
+          </div>
+          <div class="cert-ribbon">Verified</div>
+        </div>
+        <div class="cert-card glass" data-reveal>
+          <div class="cert-icon"><i class="fab fa-node-js"></i></div>
+          <div class="cert-body">
+            <h3>Node JS & Express</h3>
+            <p>Udemy</p>
+            <span class="cert-year">2024</span>
+          </div>
+          <div class="cert-ribbon">Verified</div>
+        </div>
+        <div class="cert-card glass" data-reveal>
+          <div class="cert-icon"><i class="fas fa-shield-alt"></i></div>
+          <div class="cert-body">
+            <h3>Web Security Basics</h3>
+            <p>Google</p>
+            <span class="cert-year">2025</span>
+          </div>
+          <div class="cert-ribbon">Verified</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Let's Talk</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-reveal>
+          <p class="contact-intro">Have a project in mind, or just want to say hi? I'm open to collaborations, internship opportunities, and exciting new ideas. Drop me a message!</p>
+          <div class="contact-details">
+            <div class="contact-item glass">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="ci-label">Email</span>
+                <span class="ci-val">25cs098@kpriet.ac.in</span>
+              </div>
+            </div>
+            <div class="contact-item glass">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <span class="ci-label">Phone</span>
+                <span class="ci-val">+91 7530098146</span>
+              </div>
+            </div>
+            <div class="contact-item glass">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <span class="ci-label">Location</span>
+                <span class="ci-val">Tamil Nadu, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap glass" data-reveal>
+          <form id="contactForm" class="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your Name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 XXXXXXXXXX" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+              <span class="btn-loading hidden"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+            </button>
+            <div id="formMsg" class="form-msg hidden"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">Kamesh<span class="dot">.</span></div>
+      <p class="footer-tagline">Full Stack Developer & Web Designer</p>
+      <div class="social-links">
+        <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="mailto:25cs098@kpriet.ac.in" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+      <div class="footer-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">© 2025 Kamesh. Crafted with <i class="fas fa-heart"></i> in Tamil Nadu</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
